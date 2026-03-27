@@ -4,7 +4,7 @@ These steps will delete Fail2Ban4Win and the firewall rules it created from a co
     ```ps1
     Stop-Service Fail2Ban4Win
     ```
-1. Remove any remaining firewall rules using either of the following techniques.
+1. Remove any remaining firewall rules using either one of the following two techniques.
     - Using the Windows Defender Firewall GUI
         1. Open Windows Defender Firewall with Advanced Security (`wf.msc`).
         1. Go to Inbound Rules.
