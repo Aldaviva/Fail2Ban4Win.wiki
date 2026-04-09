@@ -45,7 +45,7 @@ The [SamplePlugin](https://github.com/Aldaviva/Fail2Ban4Win/tree/master/SamplePl
 </Project>
 ```
 3. Create a class that implements the [`IFail2Ban4WinPlugin`](https://github.com/Aldaviva/PortForwardingManager/blob/master/Abstractions/Plugins/IFail2Ban4WinPlugin.cs) interface.
-4. Provide your custom logic to run when the PIA forwarded port changes in the `OnForwardedPortChanged(ushort?, ushort?)` method.
+4. Provide your custom logic to run when an IP address fails to authenticate in the `OnAuthFailureDetected(FailureParams)` method, or when a subnet is banned or unbanned in the `OnSubnetBanned(BanParams)` or `OnBanLifted(BanParams)` methods.
 5. Optionally provide process-lifetime initialization and cleanup logic in the class' constructor and [`IDisposable.Dispose`](https://learn.microsoft.com/en-us/dotnet/api/system.idisposable.dispose?view=netframework-4.7.2) methods, respectively.
 
 |📄 MyPlugin.cs|
