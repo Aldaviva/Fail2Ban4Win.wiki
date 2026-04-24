@@ -17,7 +17,7 @@ The [SamplePlugin](https://github.com/Aldaviva/Fail2Ban4Win/tree/master/SamplePl
 2. Declare a dependency on the [`Fail2Ban4Win.Abstractions`](https://www.nuget.org/packages/Fail2Ban4Win.Abstractions/) package.
 
 > [!WARNING]  
-> Make sure to set the `ExcludeAssets` attribute of the `PackageReference` to `runtime`, otherwise Fail2Ban4Win could load two different copies of that library, which would prevent it from discovering or loading your plugin.
+> Make sure to set the `ExcludeAssets` attribute of the `Fail2Ban4Win.Abstractions` `PackageReference` to `runtime`, otherwise Fail2Ban4Win could load two different copies of that library, which would prevent it from discovering or loading your plugin.
 
 |📄 MyPlugin.csproj|
 |-|
