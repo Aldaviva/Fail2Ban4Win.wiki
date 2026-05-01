@@ -86,7 +86,7 @@ public class MyPlugin: IFail2Ban4WinPlugin, IDisposable {
    dotnet publish
    ```
 1. Stop Fail2Ban4Win.
-1. Copy the DLLs (such as `Fail2Ban4Win.Plugins.MyPlugin.dll`) and other required files from `bin\Debug\net472\publish\` to `<installation directory>\plugins\`, which you will have to create if it doesn't already exist.
+1. Copy the DLLs (such as `Fail2Ban4Win.Plugins.MyPlugin.dll`) and other required files from `bin\Debug\net472\publish\` to `<Fail2Ban4Win installation directory>\plugins\`, which you will have to create if it doesn't already exist.
 1. Start Fail2Ban4Win.
 
 ## Debugging a plugin
